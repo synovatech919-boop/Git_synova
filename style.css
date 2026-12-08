@@ -1,0 +1,337 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --page-bg: #080d18;
+  --panel-bg: #142238;
+  --muted: #91a4bd;
+  --text: #f4f7fb;
+  --border: #31445e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: 'Kanit', sans-serif;
+  color: var(--text);
+  background: var(--page-bg);
+}
+
+.team-section {
+  min-height: 100vh;
+  padding: 64px 20px 72px;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(48, 91, 139, 0.38), transparent 55%),
+    radial-gradient(circle at 8% 75%, rgba(71, 54, 126, 0.12), transparent 28%),
+    var(--page-bg);
+}
+
+.team-container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.team-header {
+  margin-bottom: 52px;
+  text-align: center;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: fit-content;
+  margin: 0 auto 48px;
+  text-align: left;
+}
+
+.brand-icon {
+  display: grid;
+  width: 50px;
+  height: 50px;
+  place-items: center;
+  border: 1px solid #a8c4e5;
+  border-radius: 14px;
+  color: #eaf4ff;
+  background: linear-gradient(135deg, #718eaf, #17283e 75%);
+  box-shadow: 0 0 24px rgba(131, 188, 232, 0.2);
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.brand-copy h2 {
+  margin: 0;
+  color: #f5f8fc;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.brand-copy span {
+  color: #91a8c2;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.team-tag {
+  display: inline-block;
+  padding: 7px 19px;
+  border: 1px solid #46617f;
+  border-radius: 30px;
+  color: #a9c9eb;
+  background: rgba(30, 51, 77, 0.35);
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.team-header h1 {
+  margin: 18px 0 8px;
+  background: linear-gradient(90deg, #ffffff, #83bce8);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: clamp(34px, 5vw, 52px);
+  font-weight: 600;
+}
+
+.team-header > p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 300;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.member-card {
+  position: relative;
+  overflow: hidden;
+  padding: 26px 22px 24px;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  background: linear-gradient(145deg, #1a2a40, #101827 78%);
+  text-align: center;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.member-card::before {
+  position: absolute;
+  top: -75px;
+  left: 50%;
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  background: var(--glow);
+  content: "";
+  filter: blur(65px);
+  opacity: 0.2;
+  pointer-events: none;
+  transform: translateX(-50%);
+}
+
+.member-card:hover {
+  transform: translateY(-9px);
+  border-color: var(--accent);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.32), 0 0 24px var(--shadow);
+}
+
+.purple {
+  --accent: #c5a7ff;
+  --glow: #9d75ff;
+  --shadow: rgba(197, 167, 255, 0.12);
+}
+
+.blue {
+  --accent: #78d9ff;
+  --glow: #38bdf8;
+  --shadow: rgba(120, 217, 255, 0.12);
+}
+
+.green {
+  --accent: #75e2bd;
+  --glow: #34d399;
+  --shadow: rgba(117, 226, 189, 0.12);
+}
+
+.member-top {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.member-number {
+  color: #8da6c2;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.member-icon {
+  color: var(--accent);
+  font-size: 24px;
+}
+
+.avatar {
+  position: relative;
+  display: grid;
+  width: 104px;
+  height: 104px;
+  margin: 28px auto 18px;
+  place-items: center;
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+  color: #f5f8ff;
+  background: linear-gradient(135deg, #647d9c, #192b42);
+  box-shadow: 0 0 27px var(--shadow);
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.member-card h3 {
+  position: relative;
+  margin: 10px 0 5px;
+  color: #f4f7fb;
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.position {
+  display: block;
+  color: var(--accent);
+  font-size: 11px;
+  letter-spacing: 1.3px;
+}
+
+.leader {
+  display: inline-block;
+  margin-top: 10px;
+  color: #e8c77c;
+  font-size: 12px;
+}
+
+.motto {
+  position: relative;
+  min-height: 112px;
+  margin-top: 27px;
+  padding: 16px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.motto span {
+  color: #849bb5;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.motto p {
+  margin: 8px 0 0;
+  color: #dce7f5;
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+.team-footer {
+  margin-top: 58px;
+  padding: 34px 20px;
+  border: 1px solid #344b67;
+  border-radius: 22px;
+  background: linear-gradient(120deg, #182a40, #101827);
+  text-align: center;
+}
+
+.footer-label {
+  color: #90c9f5;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.team-footer h2 {
+  margin: 14px 0;
+  color: #f4f8ff;
+  font-size: clamp(21px, 3vw, 29px);
+  font-weight: 500;
+  line-height: 1.8;
+}
+
+.team-footer p {
+  margin: 0;
+  color: #90a9c4;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.team-footer small {
+  display: block;
+  margin-top: 28px;
+  color: #667d98;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .team-section {
+    padding: 38px 15px 48px;
+  }
+
+  .team-header {
+    margin-bottom: 35px;
+  }
+
+  .brand {
+    margin-bottom: 35px;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .member-card {
+    width: 100%;
+    max-width: 430px;
+    margin: 0 auto;
+  }
+
+  .team-footer {
+    margin-top: 35px;
+    padding: 27px 15px;
+  }
+
+  .team-footer p {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
